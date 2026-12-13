@@ -1,5 +1,11 @@
 # Local Operations Triage
 
+## Operational purpose and my role
+
+**Giving leaders a clearer view of priorities and follow-up.**
+
+I translated a fragmented message flow into requirements for topic histories, review queues, follow-up actions and archives, and iterated on the dashboard with AI-assisted implementation. Local classification rules support this workflow without recurring model calls in the demonstrated processing path.
+
 ![Fictional demonstration](screenshots/english-overview.png)
 
 ## Live demonstration
@@ -15,8 +21,6 @@ Runs with fictional data; no live accounts or operational systems are connected.
 ## Business problem and my role
 
 Managers need a clear view of what requires attention across messages and ongoing discussions. Individual messages are poor substitutes for a chronological topic history and an explicit next action.
-
-I defined the operational requirements, prioritisation and review workflow, iterated on the dashboard and validated its behaviour with ChatGPT-assisted implementation. This repository demonstrates that business-to-implementation process; it does not claim that I manually authored every line of code.
 
 ## Try it
 
