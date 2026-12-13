@@ -6,4 +6,4 @@ The CLI generated four fictional records, three topics and one supplied task. Br
 
 The reference date is fixed at 2026-12-12. The committed snapshot uses a fixed synthetic timestamp; a local rerun records its build time. No collector, contact export or operational database was used.
 
-![Manual archive and restore control](screenshots/manual-archive.jpg)
+![Manual archive and restore control](screenshots/english-manual-archive.png)
