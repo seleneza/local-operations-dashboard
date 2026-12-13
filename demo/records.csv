@@ -1,0 +1,5 @@
+id,date,source,site,channel,sender,subject,text,thread_id,topic_hint,category,url
+sample-001,2026-12-12,Sample chat,Venue A,Operations demo,Example sender,Private dining plan,"Planning a private dinner at Venue A for 2026-12-20. Need final guest count and staffing plan.",demo-thread-1,Private dining plan,reservations,
+sample-002,2026-12-12,Sample chat,Venue A,Operations demo,Example sender,Private dining plan,"Updated guest count for the Venue A dinner on 2026-12-20; confirm staffing with the floor lead.",demo-thread-1,Private dining plan,reservations,
+sample-003,2026-11-15,Sample email,Venue B,Reservations demo,Example sender,Past dinner,"The dinner at Venue B on 2026-11-20 is completed; invoice filed.",,Past dinner,reservations,
+sample-004,2026-12-11,Sample chat,Unassigned,General demo,Example sender,Unclear request,"Please check this item when you can; the message does not identify a venue or category.",,Unclear request,,

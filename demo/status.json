@@ -1,0 +1,10 @@
+{
+  "updated": "2026-12-12T00:00:00Z",
+  "items": 4,
+  "topics": 3,
+  "as_of": "2026-12-12",
+  "sources": {
+    "Sample chat": 3,
+    "Sample email": 1
+  }
+}
