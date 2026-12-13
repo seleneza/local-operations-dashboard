@@ -1,5 +1,13 @@
 # Local Operations Triage
 
+![Fictional demonstration](screenshots/live-demo.png)
+
+## Live demonstration
+
+[Open the interactive demo](https://seleneza.github.io/local-operations-dashboard/demo/) · [All case studies](https://github.com/seleneza)
+
+Runs with fictional data; no live accounts or operational systems are connected.
+
 **A working, fictional demonstration of an operations dashboard: turn scattered messages into reviewable topics, follow-ups and archives, using local rules rather than recurring AI inference.**
 
 ![Fictional dashboard with topic timeline and monthly archive](screenshots/overview.jpg)
